@@ -25,8 +25,6 @@ git clone [https://github.com/mikk1max/goit-cs-hw-03.git](https://github.com/mik
 cd goit-cs-hw-03
 ```
 
-(Замініть your-username на ваш логін GitHub)
-
 ### Крок 2. Створення віртуального середовища
 
 Рекомендовано створити та активувати віртуальне середовище для ізоляції залежностей проєкту.
